@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danny — Categorized Open-Source Software &amp; GitHub Directory</title>
+  <meta name="description" content="Categorized index and editorial showcase of all 28 open-source repositories by danny19862025: native Rust &amp; GTK 4 apps, Windows &amp; Linux shells, file managers, NixOS/Hyprland studios, utilities, and AI dev tools.">
+  <meta property="og:title" content="Danny — 28 Open-Source Repositories, Categorized">
+  <meta property="og:description" content="Browse all 28 repositories and 21 live websites across Desktop Shells, Files, Linux Ricing, System Utilities, AI Dev Tools, and Music Players.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://danny19862025.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23100c0d'/%3E%3Crect x='10' y='10' width='12' height='12' rx='2.5' fill='%23a72d2d' transform='rotate(45 16 16)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500..900&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Fixed Floating Pill Header -->
+  <header class="hdr" role="banner">
+    <a href="#top" class="brand" id="brand-home" aria-label="Danny repository catalog home">
+      <span class="brand__diamond" aria-hidden="true"></span>
+      <span>Danny</span>
+    </a>
+
+    <nav class="hdr__nav" aria-label="Primary navigation">
+      <a href="#categories">Categories</a>
+      <a href="#directory">Directory</a>
+      <a href="#stack">Stack</a>
+      <a href="#recent">Recent</a>
+      <a href="#connect">Clone</a>
+    </nav>
+
+    <a href="#directory" class="btn btn--solid-cream btn--sm" id="hdr-cta">
+      <span>Browse 28 repos</span>
+      <svg viewBox="0 0 28 12" fill="none" aria-hidden="true">
+        <path d="M1 6h25m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO CARD -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="fillbox">
+        <div class="display fill hero__word" style="--len: 5;" aria-hidden="true" id="hero-wordmark">Danny</div>
+      </div>
+
+      <div class="hero__body">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-heading">
+            Twenty-eight native apps, Linux studios, and dev tools — organized in one shelf.
+          </h1>
+          <p class="lead">
+            Every public repository from <strong>danny19862025</strong> across Rust, C#, Python, Nix, and JavaScript — categorized into six clear shelves with instant search and direct links to all twenty-one live websites.
+          </p>
+          <div class="hero__actions">
+            <a href="#directory" class="btn btn--solid-cream" id="hero-explore-btn">
+              <span>Explore the directory</span>
+              <svg viewBox="0 0 28 12" fill="none" aria-hidden="true">
+                <path d="M1 6h25m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <span class="status-live">
+              <span class="status-live__dot" aria-hidden="true"></span>
+              <span>28 public repos · 21 live sites · 126 stars</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero__stage" aria-label="Flagship repositories highlight">
+          <div class="hero__mock">
+            <div class="hero__float-pill">
+              <i aria-hidden="true"></i>
+              <span>21 live sites online</span>
+            </div>
+
+            <div class="mock__top">
+              <span class="mock__badge">
+                <span class="mock__badge-sq" aria-hidden="true">D</span>
+                <span>danny19862025 · Flagships</span>
+              </span>
+              <span style="opacity:.66;">6 categories</span>
+            </div>
+
+            <div class="mock__list">
+              <a class="mock__item" href="https://danny19862025.github.io/FileWheel/" target="_blank" rel="noopener">
+                <div>
+                  <strong>FileWheel</strong>
+                  <span>Rust + GTK 4 radial file converter</span>
+                </div>
+                <span class="mock__star">★ 30</span>
+              </a>
+              <a class="mock__item" href="https://danny19862025.github.io/glass-dashboard/" target="_blank" rel="noopener">
+                <div>
+                  <strong>Glass Dashboard</strong>
+                  <span>Floating Rust sidebar for Windows</span>
+                </div>
+                <span class="mock__star">★ 15</span>
+              </a>
+              <a class="mock__item" href="https://danny19862025.github.io/orbit-file-manager/" target="_blank" rel="noopener">
+                <div>
+                  <strong>Orbit File Manager</strong>
+                  <span>WPF .NET 10 &amp; Avalonia 12 explorer</span>
+                </div>
+                <span class="mock__star">★ 15</span>
+              </a>
+              <a class="mock__item" href="https://danny19862025.github.io/fastfetch-studio/" target="_blank" rel="noopener">
+                <div>
+                  <strong>Fastfetch Studio</strong>
+                  <span>Live PTY config studio &amp; presets</span>
+                </div>
+                <span class="mock__star">★ 7</span>
+              </a>
+            </div>
+
+            <div class="hero__float-stat">
+              <small>Catalog Total</small>
+              <strong>28 repos</strong>
+              <em>10 written in Rust</em>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. MARQUEE TICKER STRIP -->
+    <section class="ticker" aria-label="Key capabilities">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span class="ticker__item">Rust &amp; GTK 4 Native</span>
+          <span class="ticker__dot" aria-hidden="true"></span>
+          <span class="ticker__item ticker__item--hollow">Windows 11 &amp; Linux</span>
+          <span class="ticker__dot" aria-hidden="true"></span>
+          <span class="ticker__item">21 Live Websites</span>
+          <span class="ticker__dot" aria-hidden="true"></span>
+          <span class="ticker__item ticker__item--hollow">Hyprland &amp; NixOS Studios</span>
+          <span class="ticker__dot" aria-hidden="true"></span>
+          <span class="ticker__item">AI Agent Toolkits</span>
+          <span class="ticker__dot" aria-hidden="true"></span>
+          <span class="ticker__item ticker__item--hollow">Zero Bloat Desktop</span>
+          <span class="ticker__dot" aria-hidden="true"></span>
+        </div>
+        <div class="ticker__group" aria-hidden="true">
+          <span class="ticker__item">Rust &amp; GTK 4 Native</span>
+          <span class="ticker__dot"></span>
+          <span class="ticker__item ticker__item--hollow">Windows 11 &amp; Linux</span>
+          <span class="ticker__dot"></span>
+          <span class="ticker__item">21 Live Websites</span>
+          <span class="ticker__dot"></span>
+          <span class="ticker__item ticker__item--hollow">Hyprland &amp; NixOS Studios</span>
+          <span class="ticker__dot"></span>
+          <span class="ticker__item">AI Agent Toolkits</span>
+          <span class="ticker__dot"></span>
+          <span class="ticker__item ticker__item--hollow">Zero Bloat Desktop</span>
+          <span class="ticker__dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECH & ECOSYSTEM WORDMARK STRIP -->
+    <section class="logos reveal" aria-label="Technologies and target platforms">
+      <p class="eyebrow">Built with &amp; engineered for</p>
+      <div class="logos__list">
+        <span>Rust</span>
+        <span>GTK 4</span>
+        <span>Tauri v2</span>
+        <span>Avalonia 12</span>
+        <span>NixOS Flakes</span>
+        <span>Hyprland</span>
+        <span>Arch Linux</span>
+        <span>Windows 11</span>
+      </div>
+    </section>
+
+    <!-- 4. EDITORIAL OVERVIEW SPLIT (#story) -->
+    <section class="card on-cream marks story reveal" id="story" aria-labelledby="story-heading">
+      <div class="story__head">
+        <h2 class="h2" id="story-heading">Desktop tools shouldn't feel sluggish. They should feel immediate.</h2>
+      </div>
+
+      <div class="story__visual">
+        <div class="story__poster">
+          <div>
+            <p class="eyebrow" style="color: var(--cream);">Index Sheet · 2026</p>
+            <h3 class="h3" style="margin-top:10px;">Six categories.<br>One repository hub.</h3>
+          </div>
+          <div class="poster__rows">
+            <div class="poster__row"><b>01 · Shells &amp; Widgets</b><span>8 repos</span></div>
+            <div class="poster__row"><b>02 · Files &amp; Transfers</b><span>4 repos</span></div>
+            <div class="poster__row"><b>03 · Linux &amp; Dotfiles</b><span>7 repos</span></div>
+            <div class="poster__row"><b>04 · System &amp; Security</b><span>4 repos</span></div>
+            <div class="poster__row"><b>05 · AI &amp; Dev Tools</b><span>3 repos</span></div>
+            <div class="poster__row"><b>06 · Music &amp; Media</b><span>2 repos</span></div>
+          </div>
+          <p style="margin:0; font-size:12.5px; opacity:.65;">github.com/danny19862025</p>
+        </div>
+      </div>
+
+      <div class="story__content">
+        <p class="story__text">
+          Across Windows 11, Arch Linux, NixOS, and Gentoo, every repository here solves a daily desktop friction point — from radial drag-and-drop file conversion and Dynamic Island notches to one-click Hyprland ricing, declarative system flakes, and zero-dependency AI agent tooling.
+        </p>
+        <p class="lead" style="color: color-mix(in oklab, var(--ink) 74%, transparent);">
+          Instead of hunting through twenty-eight separate repository tabs, this catalog groups every project by purpose, surfaces its stack and star count, and jumps straight to its live website or source tree.
+        </p>
+
+        <div class="facts">
+          <div>
+            <strong>28</strong>
+            <span>Public open-source repositories indexed and categorized</span>
+          </div>
+          <div>
+            <strong>21</strong>
+            <span>Dedicated GitHub Pages websites live right now</span>
+          </div>
+          <div>
+            <strong>126</strong>
+            <span>Combined GitHub stars across the full collection</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SIX CATEGORIES SHOWCASE RAIL (#categories) -->
+    <section class="rail-section reveal" id="categories" aria-labelledby="categories-heading">
+      <div class="rail__head">
+        <div class="rail__head-copy">
+          <p class="eyebrow">Six shelves, twenty-eight tools</p>
+          <h2 class="h2" id="categories-heading">Pick a category to filter the directory</h2>
+          <p class="lead">
+            Click any shelf card below to jump straight into its repositories, or scroll horizontally to preview every area of the catalog.
+          </p>
+        </div>
+        <div class="rail__controls" aria-label="Scroll category cards">
+          <button type="button" class="icon-btn" id="rail-prev" aria-label="Scroll categories left">←</button>
+          <button type="button" class="icon-btn" id="rail-next" aria-label="Scroll categories right">→</button>
+        </div>
+      </div>
+
+      <div class="rail__track" id="category-rail" role="list">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- 6. COMPLETE CATEGORIZED DIRECTORY (#directory) -->
+    <section class="card on-olive marks directory reveal" id="directory" aria-labelledby="directory-heading">
+      <aside class="dir__sidebar">
+        <div>
+          <p class="eyebrow">Full Repository Index</p>
+          <h2 class="h2" id="directory-heading" style="margin-top:10px;">All 28 repos, categorized</h2>
+          <p class="lead" style="margin-top:14px;">
+            Filter by shelf, programming language, live demo availability, or search across names and descriptions.
+          </p>
+        </div>
+
+        <div class="dir__panel" aria-live="polite">
+          <div class="dir__panel-top">
+            <strong style="font-family:var(--font-display); font-size:16px;">Live View Summary</strong>
+            <span id="dir-active-label" style="font-size:12.5px; opacity:.72;">All categories</span>
+          </div>
+          <div class="dir__kpis">
+            <div class="dir__kpi">
+              <strong id="kpi-repos">28</strong>
+              <span>Showing</span>
+            </div>
+            <div class="dir__kpi">
+              <strong id="kpi-live">21</strong>
+              <span>Live sites</span>
+            </div>
+            <div class="dir__kpi">
+              <strong id="kpi-stars">126</strong>
+              <span>Stars</span>
+            </div>
+          </div>
+          <div class="lang-bars" id="lang-bars" aria-label="Language breakdown">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="dir__controls">
+          <div class="dir__search-row">
+            <div class="field-line">
+              <label for="repo-search">Search repositories</label>
+              <input type="search" id="repo-search" placeholder="e.g. Hyprland, GTK, clock, Rust, Nix..." autocomplete="off">
+            </div>
+            <div class="field-line">
+              <label for="repo-sort">Sort by</label>
+              <select id="repo-sort">
+                <option value="category">Category (default)</option>
+                <option value="stars">Most stars</option>
+                <option value="recent">Recently updated</option>
+                <option value="alpha">Name (A–Z)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow" style="margin-bottom:10px;">Category</p>
+            <div class="filter-pills" id="category-pills" role="group" aria-label="Filter by category">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow" style="margin-bottom:10px;">Language</p>
+            <div class="filter-pills" id="language-pills" role="group" aria-label="Filter by language">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <button type="button" class="pill toggle-pill" id="toggle-live-only" aria-pressed="false">
+            <span class="toggle-pill__dot" aria-hidden="true"></span>
+            <span>Live website only (21)</span>
+          </button>
+        </div>
+      </aside>
+
+      <div class="dir__groups" id="dir-groups">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- 7. DARK SPOTLIGHT KNOCKOUT BAND (#spotlight-band) -->
+    <section class="knockout reveal" id="spotlight-band" aria-labelledby="spotlight-heading">
+      <div class="fillbox">
+        <div class="display fill knockout__word" style="--len: 6;" aria-hidden="true">Native</div>
+      </div>
+
+      <div class="knockout__card on-cream marks">
+        <p class="eyebrow">Most Starred Flagships</p>
+        <h2 class="h3" id="spotlight-heading" style="font-size: clamp(28px, 3.2vw, 44px);">
+          Five projects leading the shelf.
+        </h2>
+        <p class="lead" style="color: color-mix(in oklab, var(--ink) 74%, transparent);">
+          From radial drag-and-drop file workflows in FileWheel to floating glass productivity in Glass Dashboard and cross-platform speed in Orbit File Manager — every flagship ships with its own documentation site.
+        </p>
+        <div class="knockout__flags">
+          <a href="https://danny19862025.github.io/FileWheel/" target="_blank" rel="noopener">FileWheel · ★30 ↗</a>
+          <a href="https://danny19862025.github.io/glass-dashboard/" target="_blank" rel="noopener">Glass Dashboard · ★15 ↗</a>
+          <a href="https://danny19862025.github.io/orbit-file-manager/" target="_blank" rel="noopener">Orbit File Manager · ★15 ↗</a>
+          <a href="https://danny19862025.github.io/fastfetch-studio/" target="_blank" rel="noopener">Fastfetch Studio · ★7 ↗</a>
+          <a href="https://danny19862025.github.io/still-clock/" target="_blank" rel="noopener">Still Clock · ★7 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. STICKY STACK STEP CARDS (#stack) -->
+    <section class="steps-grid reveal" id="stack" aria-labelledby="stack-heading">
+      <div class="steps__intro">
+        <p class="eyebrow">Architecture by Stack</p>
+        <h2 class="h2" id="stack-heading">Right tool for every desktop layer</h2>
+        <p class="lead">
+          Native Rust and C# power the latency-sensitive shells and file explorers, while Python, TypeScript, Nix, and Shell automate ricing studios, diagnostics, and declarative Linux hosts.
+        </p>
+        <a href="#directory" class="btn btn--outline" id="stack-reset-btn">
+          <span>View full index</span>
+          <svg viewBox="0 0 28 12" fill="none" aria-hidden="true">
+            <path d="M1 6h25m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="steps__stack">
+        <article class="step-card on-cream marks" style="--stack-i: 0;">
+          <div class="step-card__body">
+            <div class="step-card__num">01 / RUST &amp; GTK 4 · TAURI</div>
+            <h3 class="h3">10 native Rust repositories</h3>
+            <p class="lead" style="color: color-mix(in oklab, var(--ink) 74%, transparent);">
+              Low-memory launchers, radial converters, Arch package browsers, and floating sidebars engineered for instant startup.
+            </p>
+            <button type="button" class="link stack-filter-trigger" data-lang="Rust" style="background:none; border:none; padding:0; cursor:pointer; align-self:flex-start;">
+              Filter Rust repos in directory →
+            </button>
+          </div>
+          <div class="step-card__box">
+            <a class="step-card__repo" href="https://github.com/danny19862025/FileWheel" target="_blank" rel="noopener"><b>FileWheel</b><span>GTK 4 · ★30</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/glass-dashboard" target="_blank" rel="noopener"><b>glass-dashboard</b><span>Windows · ★15</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/spotlight" target="_blank" rel="noopener"><b>spotlight</b><span>GTK 4 · ★6</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/hyprland-studio" target="_blank" rel="noopener"><b>hyprland-studio</b><span>11 Distros · ★5</span></a>
+          </div>
+        </article>
+
+        <article class="step-card on-red marks" style="--stack-i: 1;">
+          <div class="step-card__body">
+            <div class="step-card__num">02 / C# · .NET 10 &amp; AVALONIA 12</div>
+            <h3 class="h3">3 cross-platform .NET apps</h3>
+            <p class="lead">
+              Fluid desktop shells and file browsing pairing Windows WPF with cross-platform Avalonia 12 for Linux.
+            </p>
+            <button type="button" class="link stack-filter-trigger" data-lang="C#" style="background:none; border:none; padding:0; cursor:pointer; align-self:flex-start;">
+              Filter C# repos in directory →
+            </button>
+          </div>
+          <div class="step-card__box">
+            <a class="step-card__repo" href="https://github.com/danny19862025/orbit-file-manager" target="_blank" rel="noopener"><b>orbit-file-manager</b><span>WPF &amp; Avalonia · ★15</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/still-clock" target="_blank" rel="noopener"><b>still-clock</b><span>16 Presets · ★7</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/easy-notch" target="_blank" rel="noopener"><b>easy-notch</b><span>Dynamic Notch · ★5</span></a>
+          </div>
+        </article>
+
+        <article class="step-card on-olive marks" style="--stack-i: 2;">
+          <div class="step-card__body">
+            <div class="step-card__num">03 / JAVASCRIPT, TYPESCRIPT &amp; PYTHON</div>
+            <h3 class="h3">11 UI studios, monitors &amp; AI kits</h3>
+            <p class="lead">
+              Live PTY terminal studios, telemetry widgets, encrypted local vaults, music players, and zero-dependency AI coding tools.
+            </p>
+            <button type="button" class="link stack-filter-trigger" data-lang="Python" style="background:none; border:none; padding:0; cursor:pointer; align-self:flex-start;">
+              Filter Python repos in directory →
+            </button>
+          </div>
+          <div class="step-card__box">
+            <a class="step-card__repo" href="https://github.com/danny19862025/fastfetch-studio" target="_blank" rel="noopener"><b>fastfetch-studio</b><span>Python · ★7</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/prism-monitor" target="_blank" rel="noopener"><b>prism-monitor</b><span>Python · ★6</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/toolshelf" target="_blank" rel="noopener"><b>toolshelf</b><span>HTML · ★4</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/design-scout" target="_blank" rel="noopener"><b>design-scout</b><span>JS CLI · ★1</span></a>
+          </div>
+        </article>
+
+        <article class="step-card on-cream marks" style="--stack-i: 3;">
+          <div class="step-card__body">
+            <div class="step-card__num">04 / NIX FLAKES &amp; SHELL</div>
+            <h3 class="h3">4 declarative Linux &amp; installer repos</h3>
+            <p class="lead" style="color: color-mix(in oklab, var(--ink) 74%, transparent);">
+              Reproducible NixOS system flakes, Home Manager setups, terminal configs, and a Calamares GUI installer bridge for Gentoo.
+            </p>
+            <button type="button" class="link stack-filter-trigger" data-lang="Nix" style="background:none; border:none; padding:0; cursor:pointer; align-self:flex-start;">
+              Filter Nix repos in directory →
+            </button>
+          </div>
+          <div class="step-card__box">
+            <a class="step-card__repo" href="https://github.com/danny19862025/dotfiles" target="_blank" rel="noopener"><b>dotfiles</b><span>NixOS + k3s · ★1</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/nixos-omnibook" target="_blank" rel="noopener"><b>nixos-omnibook</b><span>Nix Flake · ★1</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/gentoo-gui-installer" target="_blank" rel="noopener"><b>gentoo-gui-installer</b><span>Shell · ★1</span></a>
+            <a class="step-card__repo" href="https://github.com/danny19862025/danny-dotfile" target="_blank" rel="noopener"><b>danny-dotfile</b><span>Shell · ★1</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. RECENTLY SHIPPED LOG (#recent — .on-red) -->
+    <section class="card on-red marks drops reveal" id="recent" aria-labelledby="recent-heading">
+      <div class="drops__intro">
+        <p class="eyebrow">Push Timeline</p>
+        <h2 class="h2" id="recent-heading">Shipped recently</h2>
+        <p class="lead">
+          Fresh commits and live GitHub Pages deployments across desktop shells, Linux installers, monitors, and file utilities.
+        </p>
+      </div>
+
+      <ul class="drops__list" id="recent-list">
+        <!-- Populated dynamically by app.js -->
+      </ul>
+    </section>
+
+    <!-- 10. HIGHLIGHTS MARQUEE (#highlights — .on-olive) -->
+    <section class="card on-olive marks voices reveal" id="highlights" aria-labelledby="highlights-heading">
+      <div class="voices__head">
+        <div>
+          <p class="eyebrow">Across the Shelf</p>
+          <h2 class="h2" id="highlights-heading" style="margin-top:8px;">Standout capabilities</h2>
+        </div>
+      </div>
+
+      <div class="voices__viewport">
+        <div class="voices__track" id="highlights-track">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ ACCORDION (#faq — .on-cream) -->
+    <section class="card on-cream marks faq reveal" id="faq" aria-labelledby="faq-heading">
+      <div class="faq__intro">
+        <p class="eyebrow">Catalog Guide</p>
+        <h2 class="h2" id="faq-heading">Questions about the repos</h2>
+        <p class="lead" style="color: color-mix(in oklab, var(--ink) 74%, transparent);">
+          Everything here is open source on GitHub under <strong>danny19862025</strong>. Here is how the hub is organized and kept up to date.
+        </p>
+      </div>
+
+      <div class="qa-list">
+        <details class="qa" open>
+          <summary>
+            <span>How are all 28 repositories categorized?</span>
+            <span class="qa__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="qa__body">
+            Repositories are grouped into six functional shelves: Desktop Shells, Launchers &amp; Widgets (8), Files, Downloads &amp; Converters (4), Linux Ricing, Distros &amp; Dotfiles (7), System Utilities &amp; Security (4), AI Coding Agents &amp; Design Tools (3), and Music &amp; Media Players (2). You can also filter across languages or search instantaneously.
+          </p>
+        </details>
+
+        <details class="qa">
+          <summary>
+            <span>Which operating systems are supported?</span>
+            <span class="qa__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="qa__body">
+            Most flagship apps target both Windows 11 and Linux — using Rust + GTK 4, Tauri v2, or C# with WPF + Avalonia 12. Dedicated Linux tools cover Arch (Pacman/AUR/Flatpak), NixOS Flakes, Hyprland across 11 distros, and Gentoo LiveGUI.
+          </p>
+        </details>
+
+        <details class="qa">
+          <summary>
+            <span>Which projects have live demo websites?</span>
+            <span class="qa__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="qa__body">
+            Twenty-one of the twenty-eight repositories publish live GitHub Pages sites under <code>danny19862025.github.io/&lt;repo&gt;/</code>. Toggle "Live website only (21)" in the Directory section to browse every hosted project in one click.
+          </p>
+        </details>
+
+        <details class="qa">
+          <summary>
+            <span>How do I add a new repository to this hub?</span>
+            <span class="qa__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="qa__body">
+            Add an entry to <code>data/repos.json</code> (and mirror it in <code>app.js</code> for offline viewing), push to <code>main</code>, and GitHub Actions automatically redeploys this site to <code>https://danny19862025.github.io/</code>.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 12. CONNECT & QUICK CLONE CARD (#connect — .on-red) -->
+    <section class="card on-red marks reveal" id="connect" aria-labelledby="connect-heading">
+      <div class="fillbox connect__title">
+        <div class="display fill" style="--len: 10;" id="connect-heading">Explore 28</div>
+      </div>
+
+      <div class="connect__grid">
+        <div>
+          <p class="lead">
+            All repositories live on GitHub under <strong>@danny19862025</strong> — clone any project directly, inspect releases, or open an issue.
+          </p>
+          <dl class="hours">
+            <dt>GitHub Account</dt>
+            <dd>@danny19862025</dd>
+            <dt>Public Repos</dt>
+            <dd>28 indexed</dd>
+            <dt>Live Pages</dt>
+            <dd>21 project sites</dd>
+            <dt>Primary Stack</dt>
+            <dd>Rust · C# · Python · Nix · JS</dd>
+          </dl>
+          <a href="https://github.com/danny19862025" target="_blank" rel="noopener" class="link">
+            Open full GitHub profile ↗
+          </a>
+        </div>
+
+        <div class="connect__mid" aria-label="Quick category jump links">
+          <p class="eyebrow" style="color: var(--cream); margin-bottom:4px;">Jump to Shelf</p>
+          <a href="#directory" class="quick-cat" data-cat="shells"><span>01 · Shells &amp; Widgets</span><span>8 →</span></a>
+          <a href="#directory" class="quick-cat" data-cat="files"><span>02 · Files &amp; Transfers</span><span>4 →</span></a>
+          <a href="#directory" class="quick-cat" data-cat="linux"><span>03 · Linux &amp; Dotfiles</span><span>7 →</span></a>
+          <a href="#directory" class="quick-cat" data-cat="system"><span>04 · System &amp; Security</span><span>4 →</span></a>
+          <a href="#directory" class="quick-cat" data-cat="agents"><span>05 · AI &amp; Dev Tools</span><span>3 →</span></a>
+          <a href="#directory" class="quick-cat" data-cat="audio"><span>06 · Music &amp; Media</span><span>2 →</span></a>
+        </div>
+
+        <div class="connect__box">
+          <p class="eyebrow">Quick Clone Helper</p>
+          <div class="field-line">
+            <label for="clone-select">Choose any of the 28 repos</label>
+            <select id="clone-select">
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <pre class="clone-cmd" id="clone-output">git clone https://github.com/danny19862025/FileWheel.git</pre>
+          <div class="connect__actions">
+            <button type="button" class="btn btn--solid-cream btn--sm" id="copy-clone-btn">
+              <span>Copy clone command</span>
+              <svg viewBox="0 0 28 12" fill="none" aria-hidden="true">
+                <path d="M1 6h25m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <a href="https://github.com/danny19862025/FileWheel" target="_blank" rel="noopener" class="link" id="clone-open-link">Open repo ↗</a>
+          </div>
+          <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MONUMENTAL FOOTER -->
+  <footer class="foot" role="contentinfo">
+    <div class="foot__top">
+      <p class="foot__word">Danny</p>
+      <nav class="foot__nav" aria-label="Footer navigation">
+        <a href="#categories" class="link">Categories</a>
+        <a href="#directory" class="link">Directory</a>
+        <a href="#stack" class="link">Stack</a>
+        <a href="#recent" class="link">Recent</a>
+        <a href="#faq" class="link">FAQ</a>
+        <a href="https://github.com/danny19862025" target="_blank" rel="noopener" class="link">GitHub ↗</a>
+      </nav>
+    </div>
+    <div class="foot__bottom">
+      <span>© 2026 danny19862025 · 28 public open-source repositories organized into 6 shelves</span>
+      <span>Built for fast, native desktop &amp; Linux workflows.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
