@@ -245,7 +245,7 @@
         pushedAt: "2026-12-26",
         platforms: ["Gentoo Linux"],
         url: "https://github.com/danny19862025/gentoo-gui-installer",
-        homepage: "",
+        homepage: "https://danny19862025.github.io/gentoo-gui-installer/",
         description: "Unofficial script that adds the Calamares graphical installer to a running Gentoo LiveGUI USB."
       },
       {
@@ -369,6 +369,30 @@
         description: "CodeRabbit-style bug finder, anti-vibe-code scanner, and fix-rerun kit for Claude Code and Antigravity."
       },
       {
+        name: "video-to-skill",
+        displayName: "Video-to-Skill",
+        category: "agents",
+        language: "Python",
+        stars: 0,
+        pushedAt: "2026-12-26",
+        platforms: ["AI Agents"],
+        url: "https://github.com/danny19862025/video-to-skill",
+        homepage: "",
+        description: "Skill that turns a video link into a reusable AI agent skill: a daily-task workflow, or a video style with its effects and animations. For Antigravity, Claude Code, Codex and Cursor."
+      },
+      {
+        name: "release-update",
+        displayName: "Release Update",
+        category: "agents",
+        language: "Python",
+        stars: 0,
+        pushedAt: "2026-12-26",
+        platforms: ["AI Agents"],
+        url: "https://github.com/danny19862025/release-update",
+        homepage: "",
+        description: "Claude Code skill that finishes an app release: Windows .exe, Linux .tar.gz, Microsoft Store package, website and README."
+      },
+      {
         name: "Pulse",
         displayName: "Pulse",
         category: "audio",
@@ -389,7 +413,7 @@
         pushedAt: "2026-12-25",
         platforms: ["Windows", "Linux"],
         url: "https://github.com/danny19862025/pulse-music-player",
-        homepage: "",
+        homepage: "https://danny19862025.github.io/pulse-music-player/",
         description: "Customisable desktop music player supporting local libraries, Jellyfin/Navidrome, Spotify, YouTube, Apple Music, and SoundCloud. Built with Tauri + Rust + Svelte."
       }
     ]
