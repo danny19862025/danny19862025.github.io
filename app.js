@@ -386,11 +386,11 @@
         category: "agents",
         language: "Python",
         stars: 0,
-        pushedAt: "2026-12-26",
+        pushedAt: "2026-12-27",
         platforms: ["AI Agents"],
         url: "https://github.com/danny19862025/release-update",
-        homepage: "",
-        description: "Claude Code skill that finishes an app release: Windows .exe, Linux .tar.gz, Microsoft Store package, website and README."
+        homepage: "https://danny19862025.github.io/release-update/",
+        description: "AI agent skill that finishes an app release: Windows .exe, Linux .tar.gz, Microsoft Store package, website and README. For Antigravity, Claude Code, Codex and Cursor."
       },
       {
         name: "Pulse",

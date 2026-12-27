@@ -5,7 +5,7 @@
 An editorial, searchable showcase and categorized index of all **30 public repositories** by [@danny19862025](https://github.com/danny19862025), covering native Rust & GTK 4 apps, Windows & Linux desktop shells, file managers, NixOS/Hyprland ricing studios, system utilities, AI coding agent kits, and desktop music players.
 
 - **Live Website:** [https://danny19862025.github.io/](https://danny19862025.github.io/)
-- **Total Repositories Indexed:** 30 (23 with dedicated live GitHub Pages sites)
+- **Total Repositories Indexed:** 30 (24 with dedicated live GitHub Pages sites)
 - **Catalog Data:** [`data/repos.json`](data/repos.json)
 
 ---
@@ -61,7 +61,7 @@ An editorial, searchable showcase and categorized index of all **30 public repos
 | [**design-scout**](https://github.com/danny19862025/design-scout) | Cross-platform AI skill and zero-dependency CLI for curated web galleries, reference design DNA extraction, and anti-slop audits across 11 AI platforms. | JavaScript | 1 | [Live ↗](https://danny19862025.github.io/design-scout/) |
 | [**clean-review**](https://github.com/danny19862025/clean-review) | CodeRabbit-style bug finder, anti-vibe-code scanner, and fix-rerun kit for Claude Code and Antigravity. | JavaScript | 1 | [Live ↗](https://danny19862025.github.io/clean-review/) |
 | [**video-to-skill**](https://github.com/danny19862025/video-to-skill) | Skill that turns a video link into a reusable AI agent skill: a daily-task workflow, or a video style with its effects and animations. For Antigravity, Claude Code, Codex and Cursor. | Python | 0 | — |
-| [**release-update**](https://github.com/danny19862025/release-update) | Claude Code skill that finishes an app release: Windows .exe, Linux .tar.gz, Microsoft Store package, website and README. | Python | 0 | — |
+| [**release-update**](https://github.com/danny19862025/release-update) | AI agent skill that finishes an app release: Windows .exe, Linux .tar.gz, Microsoft Store package, website and README. For Antigravity, Claude Code, Codex and Cursor. | Python | 0 | [Live ↗](https://danny19862025.github.io/release-update/) |
 
 ## 06. Music & Media Players (2)
 
