@@ -2,10 +2,10 @@
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-danny19862025.github.io-a72d2d?style=for-the-badge)](https://danny19862025.github.io/)
 
-An editorial, searchable showcase and categorized index of all **31 public repositories** by [@danny19862025](https://github.com/danny19862025), covering native Rust & GTK 4 apps, Windows & Linux desktop shells, file managers, NixOS/Hyprland ricing studios, system utilities, AI coding agent kits, and desktop music players.
+An editorial, searchable showcase and categorized index of all **32 public repositories** by [@danny19862025](https://github.com/danny19862025), covering native Rust & GTK 4 apps, Windows & Linux desktop shells, file managers, NixOS/Hyprland ricing studios, system utilities, AI coding agent kits, and desktop music players.
 
 - **Live Website:** [https://danny19862025.github.io/](https://danny19862025.github.io/)
-- **Total Repositories Indexed:** 31 (25 with dedicated live GitHub Pages sites)
+- **Total Repositories Indexed:** 32 (26 with dedicated live GitHub Pages sites)
 - **Catalog Data:** [`data/repos.json`](data/repos.json)
 
 ---
@@ -54,7 +54,7 @@ An editorial, searchable showcase and categorized index of all **31 public repos
 | [**dailycheck**](https://github.com/danny19862025/dailycheck) | Local Linux desktop planner with flexible reminders, checklists, time tracking, iCalendar sync, and completion check-ins. | Python | 2 | — |
 | [**pocket-vault**](https://github.com/danny19862025/pocket-vault) | KeyKite: open-source Python/Tkinter encrypted password manager with live strength meter, 20s clipboard timeout, and auto-lock. | Python | 1 | — |
 
-## 05. AI Coding Agents & Design Tools (5)
+## 05. AI Coding Agents & Design Tools (6)
 
 | Repository | Description | Language | Stars | Website |
 | --- | --- | --- | ---: | --- |
@@ -63,6 +63,7 @@ An editorial, searchable showcase and categorized index of all **31 public repos
 | [**clean-review**](https://github.com/danny19862025/clean-review) | CodeRabbit-style bug finder, anti-vibe-code scanner, and fix-rerun kit for Claude Code and Antigravity. | JavaScript | 1 | [Live ↗](https://danny19862025.github.io/clean-review/) |
 | [**video-to-skill**](https://github.com/danny19862025/video-to-skill) | Skill that turns a video link into a reusable AI agent skill: a daily-task workflow, or a video style with its effects and animations. For Antigravity, Claude Code, Codex and Cursor. | Python | 0 | — |
 | [**release-update**](https://github.com/danny19862025/release-update) | AI agent skill that finishes an app release: Windows .exe, Linux .tar.gz, Microsoft Store package, website and README. For Antigravity, Claude Code, Codex and Cursor. | Python | 0 | [Live ↗](https://danny19862025.github.io/release-update/) |
+| [**agent-eyes**](https://github.com/danny19862025/agent-eyes) | AI agent skill that auto-inspects web apps (screenshots, DOM, console, network) and captures desktop or app windows across Linux, macOS, and Windows/WSL. For Antigravity, Claude Code, Codex and Cursor. | Python | 0 | [Live ↗](https://danny19862025.github.io/agent-eyes/) |
 
 ## 06. Music & Media Players (2)
 
