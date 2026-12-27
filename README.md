@@ -2,10 +2,10 @@
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-danny19862025.github.io-a72d2d?style=for-the-badge)](https://danny19862025.github.io/)
 
-An editorial, searchable showcase and categorized index of all **30 public repositories** by [@danny19862025](https://github.com/danny19862025), covering native Rust & GTK 4 apps, Windows & Linux desktop shells, file managers, NixOS/Hyprland ricing studios, system utilities, AI coding agent kits, and desktop music players.
+An editorial, searchable showcase and categorized index of all **31 public repositories** by [@danny19862025](https://github.com/danny19862025), covering native Rust & GTK 4 apps, Windows & Linux desktop shells, file managers, NixOS/Hyprland ricing studios, system utilities, AI coding agent kits, and desktop music players.
 
 - **Live Website:** [https://danny19862025.github.io/](https://danny19862025.github.io/)
-- **Total Repositories Indexed:** 30 (24 with dedicated live GitHub Pages sites)
+- **Total Repositories Indexed:** 31 (25 with dedicated live GitHub Pages sites)
 - **Catalog Data:** [`data/repos.json`](data/repos.json)
 
 ---
@@ -32,13 +32,14 @@ An editorial, searchable showcase and categorized index of all **30 public repos
 | [**download-fast**](https://github.com/danny19862025/download-fast) | Fast, polite download manager for Windows, paired with a companion browser extension. | Rust | 3 | [Live ↗](https://danny19862025.github.io/download-fast/) |
 | [**easy-file**](https://github.com/danny19862025/easy-file) | High-performance Rust + Tauri v2 Linux file manager with 5 view modes, split panes, 9 themes, PTY terminal, SMB/SFTP/FTP/WebDAV, and Google Drive/Dropbox sync. | TypeScript | 0 | [Live ↗](https://danny19862025.github.io/easy-file/) |
 
-## 03. Linux Ricing, Distros & Dotfiles (7)
+## 03. Linux Ricing, Distros & Dotfiles (8)
 
 | Repository | Description | Language | Stars | Website |
 | --- | --- | --- | ---: | --- |
 | [**fastfetch-studio**](https://github.com/danny19862025/fastfetch-studio) | One-click Fastfetch config studio with live PTY preview, 5 community collections, custom PNG/SVG logo upload & resize, and automatic backups. | Python | 7 | [Live ↗](https://danny19862025.github.io/fastfetch-studio/) |
 | [**hyprland-studio**](https://github.com/danny19862025/hyprland-studio) | Universal one-click Hyprland ricing & multi-distro setup studio across 11 Linux distributions. | Rust | 5 | [Live ↗](https://danny19862025.github.io/hyprland-studio/) |
 | [**ArchEasy**](https://github.com/danny19862025/ArchEasy) | Rust and GTK 4 software browser for Arch Linux: Pacman, AUR, Flatpak, GitHub builds, config presets and backups. | Rust | 3 | [Live ↗](https://danny19862025.github.io/ArchEasy/) |
+| [**GentooEasy**](https://github.com/danny19862025/GentooEasy) | Unofficial Rust and GTK 4 software app for Gentoo Linux: search, preview, install and update packages. Early test version. | Rust | 0 | [Live ↗](https://danny19862025.github.io/GentooEasy/) |
 | [**gentoo-gui-installer**](https://github.com/danny19862025/gentoo-gui-installer) | Unofficial script that adds the Calamares graphical installer to a running Gentoo LiveGUI USB. | Shell | 1 | [Live ↗](https://danny19862025.github.io/gentoo-gui-installer/) |
 | [**dotfiles**](https://github.com/danny19862025/dotfiles) | Declarative NixOS Flakes, Home Manager, Hyprland & GNOME desktop configs, and k3s homelab setup. | Nix | 1 | [Live ↗](https://danny19862025.github.io/dotfiles/) |
 | [**danny-dotfile**](https://github.com/danny19862025/danny-dotfile) | NixOS and terminal dotfiles (Alacritty, Kitty, Ghostty, Fish, Zsh, Starship, Fastfetch). | Shell | 1 | — |

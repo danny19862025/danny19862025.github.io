@@ -234,6 +234,18 @@
       "description": "Rust and GTK 4 software browser for Arch Linux: Pacman, AUR, Flatpak, GitHub builds, config presets and backups."
     },
     {
+      "name": "GentooEasy",
+      "displayName": "Gentoo Easy",
+      "category": "linux",
+      "language": "Rust",
+      "stars": 0,
+      "pushedAt": "2026-12-27",
+      "platforms": ["Gentoo Linux"],
+      "url": "https://github.com/danny19862025/GentooEasy",
+      "homepage": "https://danny19862025.github.io/GentooEasy/",
+      "description": "Unofficial Rust and GTK 4 software app for Gentoo Linux: search, preview, install and update packages. Early test version."
+    },
+    {
       "name": "gentoo-gui-installer",
       "displayName": "Gentoo GUI Installer",
       "category": "linux",
